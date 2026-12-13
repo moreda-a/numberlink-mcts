@@ -1,6 +1,6 @@
 # Monte Carlo tree search for grid puzzles
 
-[Numberlink solver](MCTS/src/spf/) · [Task assignment](MCTS/src/dcmagamcts/) · [Example grids](MCTS/testcase/) · [Pathfinding projects](https://github.com/moreda-a/fmapf#related-repositories)
+[Numberlink solver](MCTS/src/spf/) · [Task assignment](MCTS/src/dcmagamcts/) · [Example grids](MCTS/testcase/) · [Pathfinding projects](https://github.com/moreda-a/multi-agent-pathfinding#related-repositories)
 
 This repository contains an early Java implementation of two grid problems. In one, the endpoints are fixed. In the other, the agents choose goals as they move.
 
@@ -14,7 +14,7 @@ Our [CoG 2019 paper](https://ieee-cog.org/2019/papers/paper_254.pdf) describes t
 
 ## Task assignment
 
-[`DCMAGAMCTS`](MCTS/src/dcmagamcts/) explores decentralized planning. For the full set of 22 instances from our ICCAR 2020 paper, use [prima2019](https://github.com/moreda-a/prima2019#instance-index).
+[`DCMAGAMCTS`](MCTS/src/dcmagamcts/) explores decentralized planning. For the full set of 22 instances from our ICCAR 2020 paper, use [the cooperative task assignment benchmark](https://github.com/moreda-a/cooperative-task-assignment#instance-index).
 
 ## Running the original project
 
